@@ -1,0 +1,20 @@
+name: MyVideos
+options:
+  bundleIdPrefix: com.family
+targets:
+  MyVideos:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [MyVideosApp.swift]
+    scheme: {}
+    settings:
+      TARGETED_DEVICE_FAMILY: "2"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: My Videos
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
